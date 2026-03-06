@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+@theme {
+  --font-sans: "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #FF6B6B;
+  --color-secondary: #4ECDC4;
+  --color-accent: #FFE66D;
+  --color-soft: #F7FFF7;
+}
+
+body {
+  @apply bg-soft text-slate-800 antialiased;
+  direction: rtl;
+}
+
+.glass {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-transform active:scale-95 shadow-lg;
+}
+
+.btn-secondary {
+  @apply bg-secondary text-white px-6 py-3 rounded-2xl font-bold hover:scale-105 transition-transform active:scale-95 shadow-lg;
+}
+
+.card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl p-6 rounded-3xl;
+}
+
